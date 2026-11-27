@@ -1,0 +1,133 @@
+:root {
+    --background-color: rgb(15, 79, 79);
+}
+
+body {
+    margin: 0;
+    background-color: var(--background-color);
+    color: antiquewhite;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #1F2937;
+    padding: 12px;
+    color: rgba(255, 255, 255, 0.879);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#theme-switch {
+    background-color: #1F2937;
+    cursor: pointer;
+}
+
+.darkModeIcon, #theme-switch {
+    margin: 0 15px 0 0;
+    border: 0;
+    width: 50px;
+    height: 50px; 
+}
+
+.darkMode {
+    --background-color: #070b1d;
+}
+
+.header-links {
+    display: flex;
+    align-items: center; 
+}
+
+.header-links a {
+    color: rgba(255, 255, 255, 0.874);
+    padding: 0 10px;
+    text-decoration: none;
+}
+
+.review a:link {
+  color: aqua;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.review a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.review a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+h2 {
+    background-color: rgb(145, 160, 155);
+    padding: 15px;
+    margin-top: 0;
+    color: rgba(0, 0, 0, 0.988);
+    font-family: Century;
+    border-radius: 5px;
+}
+
+.link {
+    margin-top: -40px;
+}
+
+.star {
+    color: goldenrod;
+    font-size: 20px;
+}
+
+hr {
+    outline-style: dashed;
+}
+
+.review {
+    margin-left: 12px;
+    padding: 15px;
+}
+
+.review-upper {
+    display: flex;
+    gap: 80px;
+}
+
+.song-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.song-details p {
+    margin: 8px 0 8px 0;
+}
+
+.preview-download-btns {
+    align-self: flex-start;
+    margin-top: 26px;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    border: 3px solid #333333;
+    border-radius: 40px;
+}
+
+footer {
+    color: white;
+    background-color: #1F2937;
+    text-align: center;
+    padding: 20px;
+}

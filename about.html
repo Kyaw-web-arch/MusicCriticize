@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width" initial-scale= 1.0>
+    <title>About - Music Critique</title>
+    <link rel="stylesheet" href="styles/aboutPageStyle.css">
+    <script type="text/javascript" src="scripts/aboutPage.js" defer></script>
+</head>
+<body>
+    <header>
+        <strong>♫ Music Critique</strong>
+        <div class="header-links">
+            <button id="theme-switch">
+                <img src="images/dark-mode.png" class="darkModeIcon">
+            </button>   
+            <a href="index.html">Home</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="about.html">About</a>
+        </div>
+    </header>
+
+    <section class="about-musicCritique">
+        <h2>ABOUT MUSIC CRITIQUE</h2>
+        <p>
+            We are a group of music enthusiasts dedicated to exploring the emotional and artistic depths of 
+            modern sounds. <br>Our mission is to provide a space where listeners can find curated reviews that 
+            treat every song like a masterpiece.
+        </p>
+    </section>
+
+    <section class="ourTeam">
+        <div>
+            <h3>♫ABOUT OUR MUSIC TEAM ♫</h3>
+            <p>
+                Our team is a diverge group of students brought together by a shared passion for music and 
+                digital storytelling. <br>Therefore, our collaboration of webpage creativity by the leader and 
+                the co-leader and some data collections by other members.<br> We aim for a beautiful website 
+                for all of the users.
+            </p>
+        </div>
+    </section>
+
+  
+
+    <section class="form">
+        <div class="box">
+            <p>As we have presented our song reviews, Let us know about your favourites</p>
+            <form onsubmit="return false">
+                <label for="song">What is the name of the song that you want to recommend us?</label>
+                <input type="text" id="song" size="40"></p>
+
+                <label for="artist">Who is the artist / band?</label><br>
+                <input type="text" id="artist" size="40"></p>
+
+                <label for="genre">What genre is that song?</label><br>
+                <input type="text" id="genre" size="40">
+
+                <p>Rate the song out of five:</p> 
+                    <input type="radio" id="1" name="r">
+                    <label for="1">1</label>
+                    <input type="radio" id="2" name="r">
+                    <label for="2">2</label>
+                    <input type="radio" id="3" name="r">
+                    <label for="3">3</label>
+                    <input type="radio" id="4" name="r">
+                    <label for="4">4</label>
+                    <input type="radio" id="5" name="r">
+                    <label for="5">5</label>
+
+                <label id="description"><p>Any description ? :</p></label>
+                <textarea id="description" rows="2" cols="40"></textarea>
+
+                <div class="submit-resetBtns">
+                    <input type="submit" id="submit" name="submit">
+                    <label for="submit"></label>
+                    <input type="reset" id="reset" name="submit">
+                    <label for="reset"></label>
+                </div>
+                <h3>THANK YOU FOR CHECKING OUR MUSIC CRITIQUE!</h3>
+            </form>
+        </div>
+    </section>
+
+    <br>
+
+    <footer>
+        <table width="100%">
+            <tr>
+                <td id="td1">© Music Critique Team</td>
+                <td align="right">
+                    <a href="index.html">
+                        <button type="button" class="btn">Return to Home &rarr;</button>
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

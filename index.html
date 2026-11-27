@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Critique Project</title>
+    <link rel="stylesheet" href="styles/homePageStyle.css">
+    <script type="text/javascript" src="scripts/homePage.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <strong class="header-title">♫ Music Critique</strong>
+        <div class="header-links">
+            <button id="theme-switch">
+                <img src="images/dark-mode.png" class="darkModeIcon">
+            </button>
+            <a href="index.html">Home</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="about.html">About</a>   
+        </div>
+    </header>
+
+    <div class="intro">
+        <h1>♫ WELCOME TO MUSIC CRITIQUE ♫</h1>
+        <p class="intro-p1">Where every beat is a brushstroke and every lyric tells a story.</p>
+        <p class="intro-p2">Step inside to explore our curated collection of sounds!</p>
+        <a href="reviews.html"><button type="button">Explore All Reviews →</button></a>
+    </div>
+
+    <div class="questions">
+        <h3>Please fill in your info to match your music type!</h3>
+        <form onsubmit="return false;"> 
+            <div class="questions-age">
+                <label for="age">(1) Age:</label>
+                <input type="number" id="age" name="age" min="1">
+            </div>
+
+            <div class="questions-gender">
+                <p>(2) Choose your gender:</p>               
+                <input type="radio" id="he" name="gender">
+                <label for="he">He/Him</label> 
+                <input type="radio" id="she" name="gender">
+                <label for="she">She/Her</label>
+                <input type="radio" id="they" name="gender">
+                <label for="they">They/Them</label>
+                <input type="radio" id="others" name="gender">
+                <label for="others">Others</label>
+            </div>
+
+            <div class="questions-addict">
+                <p>(3) Are you a music addict?</p>
+                <input type="radio" id="addict-yes" name="addict">
+                <label for="addict-yes">Yes</label>
+                <input type="radio" id="addict-no"  name="addict">
+                <label for="addict-no">No</label>
+            </div>
+
+            <div class="questions-genres">
+                <p>(4) Choose your favourite music genres:</p>
+                <div class="questions-genres-row1">
+                    <input type="checkbox" id="pop" name="pop">
+                    <label for="pop">Pop</label>
+                    <input type="checkbox" id="indie"name="indie">
+                    <label for="indie">Indie</label>
+                    <input type="checkbox" id="rap" name="rap">
+                    <label for="rap">Rap</label>
+                    <input type="checkbox" id="classical" name="classical">
+                    <label for="classical">Classical</label>
+                </div>
+                
+                <div class="questions-gender-row2">
+                    <input type="checkbox" id="rock" name="rock">
+                    <label for="rock">Rock</label>
+                    <input type="checkbox" id="jazz" name="jazz">
+                    <label for="jazz">Jazz</label>
+                    <input type="checkbox" id="hip-hop" name="hip-hop">
+                    <label for="hip-hop">Hip-hop</label>
+                    <input type="checkbox" id="others" name="others">
+                    <label for="others">Others</label>
+                </div>
+            </div>
+
+            <div class="submit-resetBtns">
+                <input type="submit" id="submit" name="submit">
+                <label for="submit"></label>
+                <input type="reset" id="reset" name="submit">
+                <label for="reset"></label>
+            </div>
+
+            <p><b>Thank you for your answers!</b></p>
+        </form>
+    </div>
+
+    <div class="music-boxes">
+        <div class="music-boxes-row1">
+            <a href="reviews.html#harvey">
+                <img src="images/she-needs-him.jpg" alt="She Needs Him">
+            </a>
+            <a href="reviews.html#manchild">
+                <img src="images/manchild.jpg" alt="Manchild">
+            </a>
+            <a href="reviews.html#tenebre-rosso-sangue">
+                <img src="images/tenebre-rosso-sangue.jpg" alt="Tenebre Rosso Sangue">
+            </a>
+            <a href="reviews.html#humble">
+                <img src="images/humble.jpg" alt="Humble">
+            </a>
+            <a href="reviews.html#fashion">
+                <img src="images/fashion.jpg" alt="FaSHioN">
+            </a>
+        </div>
+
+        <div class="music-boxes-row2">
+            <a href="reviews.html#bad-habit">
+                <img src="images/bad-habit.jpg" alt="Bad Habits">
+            </a>
+            <a href="reviews.html#cig">
+                <img src="images/cig-out-the-windows.jpg" alt="Cigarettes out the Window">
+            </a>
+            <a href="reviews.html#a-linn-si">
+                <img src="images/a-linn-si.jpg" alt="A Lin Si">
+            </a>
+            <a href="reviews.html#accident">
+                <img src="images/accident.jpg" alt="Accident">
+            </a>
+            <a href="reviews.html#min-mha-min">
+                <img src="images/min-mha-min.jpg" alt="Min Mha Min">
+            </a>
+        </div>
+
+        <p>Click on a cover that attracts your attention to see its review!</p>
+    </div>
+
+    <footer>
+        <p>© 2026 Music Critique Team</p>
+        <p class="darkModeAttribution">Dark Mode icon made by mpanicon from <a href="https://www.flaticon.com/free-icon/night-mode_12301305?term=dark+mode&related_id=12301305">www.flaticon.com</a></p>
+    </footer>
+</body>
+</html>

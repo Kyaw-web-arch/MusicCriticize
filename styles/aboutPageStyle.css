@@ -1,0 +1,163 @@
+:root {
+    --background: linear-gradient(180deg,whitesmoke , rgba(8, 69, 69, 0.932));
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #1F2937;
+    padding: 12px;
+    color: rgba(255, 255, 255, 0.879);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-links {
+    display: flex;
+    align-items: center; 
+}
+
+.darkMode {
+    --background: #070b1d;
+}
+
+#theme-switch {
+    background-color: #1F2937;
+    cursor: pointer;
+}
+
+.darkModeIcon, #theme-switch {
+    margin: 0 15px 0 0;
+    border: 0;
+    width: 50px;
+    height: 50px; 
+}
+
+.header-links {
+    display: flex;
+    align-items: center; 
+}
+
+.header-links a {
+    color: rgba(255, 255, 255, 0.874);
+    padding: 0 10px;
+    text-decoration: none;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.about-musicCritique {
+    background-color: rgba(8, 58, 58, 0.963);
+    border: 2px solid  rgba(7, 100, 100, 0.622);
+    text-align: center;
+    margin: 15px 25px 15px 25px;
+    border-radius: 20px;
+    color: whitesmoke;
+    box-shadow: 0px 3px 3px  rgba(0, 0, 0, 0.637);
+    
+}
+
+.ourTeam {
+    width: 1000px;
+    height: 40%;
+    background-color: rgba(8, 58, 58, 0.963);
+    border: 2px solid  rgba(7, 100, 100, 0.622);
+    text-align: center;
+    margin: 25px 250px 25px 250px;
+    border-radius: 20px;
+    color: whitesmoke;
+    box-shadow: 0px 3px 3px  rgba(0, 0, 0, 0.637);
+}
+
+.form {
+    width: 1000px;
+    height: 60%;
+    background-color: rgba(8, 58, 58, 0.963);
+    border: 2px solid  rgba(7, 100, 100, 0.622);
+    margin-top: 50px;
+    text-align: center;
+    margin-left: 250px;
+    border-radius: 20px;
+    color: whitesmoke;
+    display: flex;    
+    justify-content: center;
+}
+
+.box {
+    width: 500px;
+    height: 30%;
+    background-color: rgb(169, 168, 168);
+    color:  rgba(7, 43, 43, 0.963);
+    margin: 15px 0 15px 0;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow:  8px -10px 5px rgba(145, 133, 133, 0.3);
+}
+
+input {
+    background-color:  rgba(188, 219, 219, 0.842);
+}
+
+textarea {
+    background-color:  rgba(188, 219, 219, 0.842);
+}
+
+
+footer {
+    width: 1000px;
+    height: 15px;
+    /* border: 1px solid  rgba(7, 100, 100, 0.622); */
+    background-color:  rgba(5, 44, 44, 0.622);
+    box-shadow: 0px 0px 15px 5px rgba(12, 11, 11, 0.659);
+    padding: 5px;
+    margin: 30px;
+    border-radius: 20px;
+    padding-top: 25px;
+    /* text-align: center; */
+     margin-left: 250px;
+}
+
+#td1 {
+    width: 20%;
+    height: 40px;
+    border: 1px solid  rgba(175, 202, 202, 0.908);
+    background-color:  rgba(188, 219, 219, 0.842);
+    border-radius: 10px;
+    box-shadow: 8px -8px 5px rgba(0, 0, 0, 0.497);
+    position: relative;
+    top: -0.1px;
+    transform: translateY(-50px);
+    text-align: center;
+    font-size: 18px;
+}
+
+.btn {
+    width: 20%;
+    height: 40px;
+    border: 1px solid  rgba(175, 202, 202, 0.908);
+    background-color:  rgba(188, 219, 219, 0.842);
+    border-radius: 10px;
+    box-shadow: 8px -8px 5px rgba(0, 0, 0, 0.497);
+    position: relative;
+    top: 0.01px;
+    transform: translateY(-50px);
+    text-align: center;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn:hover {
+    background-color: rgb(120, 130, 131);
+}

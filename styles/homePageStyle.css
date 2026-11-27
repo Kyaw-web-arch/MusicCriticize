@@ -1,0 +1,210 @@
+/*This is the CSS file for index.html*/
+:root {
+    --background-color: rgb(15, 79, 79);
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: #1F2937;
+    padding: 12px;
+    color: rgba(255, 255, 255, 0.879);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-links {
+    display: flex;
+    align-items: center; 
+}
+
+.darkMode {
+    --background-color: #070b1d;
+}
+
+#theme-switch {
+    background-color: #1F2937;
+    cursor: pointer;
+}
+
+.darkModeIcon, #theme-switch {
+    margin: 0 15px 0 0;
+    border: 0;
+    width: 50px;
+    height: 50px; 
+}
+
+.header-links a {
+    color: rgba(255, 255, 255, 0.874);
+    padding: 0 10px;
+    text-decoration: none;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+
+.intro {
+    color: aquamarine;
+    text-align: center;
+    background-image :url("../images/indexIntroBackgroundImage.jpg");
+    padding-top: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro h1, .intro p {
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+}
+
+h1 {
+    color: whitesmoke;
+    margin-top: -100px;
+    padding: 100% auto;
+    font-size: 70px;
+    font-family: 'Tangerine', serif;
+    text-shadow: 4px 4px 4px #aaa;
+}
+
+[class*="intro-p"] {
+    margin-bottom: 0;
+    color: whitesmoke;
+    font-size: 22px;
+    font-family:"Dancing Script",cursive;
+}
+
+
+.intro button {
+    width: 170px;
+    height: 50px;
+    border-radius: 85px;
+    padding: 15px;
+    background: linear-gradient(rgba(255, 255, 255, 0.859),rgba(70, 65, 65, 0.968));
+    color: whitesmoke;
+    font-size: small;
+    font-weight: bold;
+    border: none;
+    margin-top: 30px;
+    cursor: pointer;
+}
+
+.intro button:hover {
+    background-color: rgb(8, 109, 75);
+}
+
+h3 {
+    color: wheat;
+    margin: 0 0 18px 50px;
+    padding-top: 8px;
+}
+
+.questions {
+    background-color: var(--background-color);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    border: 2px solid tan;
+    width:  380px;
+    height: 320px;
+    border-radius: 15px;
+    margin: 0 0 0 50px;
+    padding: 10px 0 20px 10px;
+    color: wheat;
+}
+
+#submit, #reset {
+    border: none;
+    border-radius: 5px;
+    padding: 5px 5px;
+    margin-top: 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#age {
+    margin-left: 20px;
+    border-radius: 5px;
+    background-color: tan;
+    border-color: tan;
+}
+
+.music-boxes {
+    background-color: var(--background-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+.music-boxes-row1 {
+    margin-bottom: 8px;
+}
+
+img {
+    max-width: 200px;
+    max-height: 200px;
+    margin: 8px;
+    border: 3px solid #333333;
+    border-radius: 40px;
+}
+
+.music-boxes p {
+    color: white;
+}
+
+footer {
+    color: white;
+    background-color: #1F2937;
+    text-align: center;
+    padding: 20px;
+}
+
+.darkModeAttribution a {
+    text-decoration: underline;
+    color: white;
+}
+
+@media screen and (max-width: 1100px) {
+    img {
+        max-width: 120px;
+        max-height: 120px;
+    }
+}
+
+@media screen and (max-width: 780px) {
+    img {
+        max-width: 80px;
+        max-height: 80px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    img {
+        max-width: 50px;
+        max-height: 50px;
+    }
+}
